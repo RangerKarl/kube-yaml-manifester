@@ -16,5 +16,9 @@ dependencies = [
 [project.scripts]
 gui-manifester = "gui_manifester.main:run"
 
+[project.optional-dependencies]
+build = ["pyinstaller>=6.3"]
+dev = ["pytest>=8.0", "pyinstaller>=6.3"]
+
 [tool.setuptools.packages.find]
 where = ["src"]
