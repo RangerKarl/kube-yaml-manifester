@@ -1,0 +1,2 @@
+[console_scripts]
+gui-manifester = gui_manifester.main:run

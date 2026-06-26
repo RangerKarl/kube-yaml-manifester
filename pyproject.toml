@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gui-manifester"
+version = "0.1.0"
+description = "Windows GUI for generating Kubernetes deployment manifests"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "PySide6>=6.6.0",
+    "PyYAML>=6.0.1",
+]
+
+[project.scripts]
+gui-manifester = "gui_manifester.main:run"
+
+[tool.setuptools.packages.find]
+where = ["src"]
